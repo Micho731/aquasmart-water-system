@@ -13,7 +13,13 @@ Three hand-etched PCBs, one 5 V and one 12 V supply.
   <img src="media/model.jpg" width="80%" alt="The model: control panel on the left, source jar and tank jar with tubing, plant pot with soil probe">
 </p>
 
-**Demo video:** [media/demo.mp4](media/demo.mp4): the model running, with the level LEDs, both pumps and the soil sensor.
+**Demo video:** the model running, with the level LEDs, both pumps and the soil sensor.
+
+
+
+https://github.com/user-attachments/assets/2c846c29-1314-4d34-a231-0909cf473d94
+
+
 
 | | |
 | --- | --- |
