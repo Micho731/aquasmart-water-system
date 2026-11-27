@@ -1,0 +1,38 @@
+{
+  "level_indicator": {
+    "led_current_mA": {
+      "25% (blue)": 8.6,
+      "50% (green)": 12.7,
+      "75% (yellow)": 13.2,
+      "100% (red)": 13.2
+    },
+    "max_water_resistance_kohm": 29.5,
+    "base_current_if_probes_touch_mA": {
+      "with 1 kOhm": 4.25,
+      "without (as built)": "unlimited"
+    }
+  },
+  "source_pump": {
+    "relay_coil_current_mA": 29.8,
+    "max_water_resistance_kohm": 10.3
+  },
+  "irrigation": {
+    "sensor_threshold_V": {
+      "turns wet": 2.75,
+      "turns dry": 2.4
+    },
+    "soil_threshold_kohm": {
+      "wet below": 8.18,
+      "dry above": 10.83
+    },
+    "relay_base_current_mA_when_output_low": {
+      "LM358 (about 0 V)": 0.0,
+      "741 on 5 V (1.5 V)": 0.68,
+      "741 on 5 V (2.0 V)": 1.18
+    },
+    "pump_starts_24h": {
+      "with hysteresis": 7,
+      "without hysteresis": 187
+    }
+  }
+}
