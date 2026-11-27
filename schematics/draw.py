@@ -9,7 +9,7 @@ import schemdraw
 import schemdraw.elements as elm
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "media"
-schemdraw.config(fontsize=11, lw=1.2)
+schemdraw.config(fontsize=11, lw=1.2, bgcolor="white")  # solid background: readable in GitHub dark mode
 FIX = "#c2410c"   # parts added or changed compared with the build
 
 
@@ -40,7 +40,7 @@ def level_indicator():
         elm.Label().at((xs[0] - 6.0, -9.8)).label(
             "Water between the common probe and a level probe turns that transistor on.   "
             "Orange: added (base resistor, base pull-down).", loc="right", fontsize=10, halign="left")
-        d.save(OUT / "sch_level.png", dpi=170)
+        d.save(OUT / "sch_level.png", dpi=170, transparent=False)
 
 
 def source_pump():
@@ -82,7 +82,7 @@ def source_pump():
             "Tank not full: Q1 off, relay released, NC closed, pump on.   "
             "Full: water reaches the probe, relay pulls in, pump off.   Orange: added.",
             loc="right", fontsize=10, halign="left")
-        d.save(OUT / "sch_source_pump.png", dpi=170)
+        d.save(OUT / "sch_source_pump.png", dpi=170, transparent=False)
 
 
 def irrigation():
@@ -169,7 +169,7 @@ def irrigation():
             "Dry soil: high resistance, low voltage at IN+, output low, relay released, NC closed, pump and DRY LED on.   "
             "Orange: added or changed (LM358 replaces the 741).",
             loc="right", fontsize=10, halign="left")
-        d.save(OUT / "sch_irrigation.png", dpi=170)
+        d.save(OUT / "sch_irrigation.png", dpi=170, transparent=False)
 
 
 if __name__ == "__main__":
